@@ -1,0 +1,11 @@
+      +--------------------------------+
+      |              SoC               |
+      | CPU ARM64   GPU   Neural Engine|
+      |    |         |         |       |
+      |    +---------+---------+       |
+      |       Interconexion            |
+      |    Controladores de memoria    |
+      +---------------+----------------+
+                      |
+              Memoria unificada
+                 (RAM comun)
